@@ -1,1 +1,3 @@
-# Usando Git
+# Trabalhando com o git no nosso padrão
+
+Para manter a simplicidade, foi decidido usar o fluxo Gitflow https://br.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow, ou seja, os projetos possuem 2 branchs apenas: O master que é a última versão oficial do projeto e o develop, que é a versão com as últimas atualizações do sistema, normalmente esperando um OK para ser "mergeada" com o branch master.
