@@ -6,7 +6,7 @@ Para o versionamento da aplicação.
 
 ``` sudo apt-get install git ```
 
-Acesse aqui
+Trabalhando com o git no nosso padrão, acesse [aqui](https://github.com/CMCuritiba/guia/wiki/git)
  
 
 ## 1.2. Pip
