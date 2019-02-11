@@ -6,6 +6,9 @@ Para o versionamento da aplicação.
 
 ``` sudo apt-get install git ```
 
+Acesse aqui
+ 
+
 ## 1.2. Pip
 
 Normalmente já vem instalado nas versões mais novas do python, mas caso precise instalar : 
