@@ -1,1 +1,23 @@
-Welcome to the guia wiki!
+# 1. Preparando o ambiente
+Certifique que você tenha instalado no seu computador :
+
+## 1.1. Git
+Para o versionamento da aplicação. 
+
+``` sudo apt-get install git ```
+
+## 1.2. Pip
+
+Normalmente já vem instalado nas versões mais novas do python, mas caso precise instalar : 
+
+```
+curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
+python get-pip.py
+```
+
+## 1.3. Vitualenv
+Para criar e gerenciar ambientes virtuais de maneira mais fácil.
+```
+pip install virtualenv
+```
+Instruções de como usar : https://virtualenv.pypa.io/en/latest/userguide/
