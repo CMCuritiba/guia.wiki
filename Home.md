@@ -24,3 +24,13 @@ Para criar e gerenciar ambientes virtuais de maneira mais fácil.
 pip install virtualenv
 ```
 Instruções de como usar : https://virtualenv.pypa.io/en/latest/userguide/
+
+## 1.4. Node.js, npm e bower
+Para o gerenciamento de pacotes css/htm/javascript, é necessário a instalação desses três pacotes
+
+```
+sudo apt-get install nodejs
+sudo apt-get install npm
+npm install -g bower
+```
+
