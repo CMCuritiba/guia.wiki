@@ -32,6 +32,13 @@ Na PEP 8 existe uma seção inteira sobre comentários, no artigo [Writing Comme
 
 ## Ferramentas
 
+Seguir todas as recomendações de estilo para a linguagem Python é uma tarefa que requer prática.
+Além disso, é inviável para algum iniciante ficar consultando a PEP 8 ou outras PEPs parecidas o tempo todo.
+Para isso servem as ferramentas chamadas linters.
+A grande maioria dos editores de texto possuem a capacidade de utilizar linters de forma integrada.
+
+No artigo [Python Code Quality: Tools & Best Practices](https://realpython.com/python-code-quality/ "Python code quality") são apresentadas diversas opções de linters e alguns editores muito usados por programadores python.
+
 ## Documentação de código
 
 ## Formatação de strings
