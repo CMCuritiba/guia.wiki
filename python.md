@@ -1,0 +1,47 @@
+# Desenvolvimento com python
+
+A linguagem de programação Python possui algumas características peculiares.
+Algumas dessas características foram projetadas especialmente para favorecer a leitura de código, aumentando a legibilidade.
+Um sinal disso é a obrigatoriedade de delimitar blocos de código com identação, outro sinal, a oitava proposta de melhoria na linguagem foi um guia de estilos, conhecido como PEP 8.
+
+## PEP 8
+
+O desenvolvimento da linguagem Python consiste em um processo conhecido como PEP.
+PEP em inglês significa *Python Enhancement Proposal*, podemos traduzir para português como Proposta de Melhoria para Python.
+Dentre as propostas, uma das mais famosas é a PEP 8, um guia de estilos para código escrito em Python.
+Na PEP 8 são descritas recomendações para quase tudo, layout de código, espaços em branco nas expressões, comentários e nomenclatura de variáveis por exemplo.
+
+Salvo raras exceções, as recomendações da PEP 8 devem ser seguidas a risca. Isto mostra profissionalismo e qualquer programador python que precisar ler o código verá sua preocupação em manter a legibilidade.
+
+Artigo com exemplos (https://realpython.com/python-pep8/ "link para artigo sobre a PEP8").
+
+Leia na integra a [PEP 8](https://www.python.org/dev/peps/pep-0008/ "PEP 8").
+
+## Comentários
+
+O fato da linguagem Python ter sido criada para ser fácil de aprender, escrever e ler acabou tendo um efeito colateral.
+Os programadores Python tendem a refletir sobre a legibilidade do código, mais ainda, são preocupados com as outras pessoas que eventualmente irão ler o código.
+Dentre outras práticas, uma das maneiras de tornar o código legível e fácil de compreender é através de comentários.
+Entretanto, excesso de comentários pode prejudicar a leitura e compreenção do código.
+Por isso, é importante seguir algumas recomendações ao escrever comentários.
+Na PEP 8 existe uma seção inteira sobre comentários, no artigo [Writing Comments in Python](https://realpython.com/python-comments-guide/ "artigo guia de comentários python") existem mais algumas boas recomendações com exemplos no próprio artigo, destaque para:
+
+  - Evitar repetições, ou seja explicar o que pode ser lido no próprio código.
+  - Muitos comentários podem ser sinal de código a ser melhorado.
+  - Sem comentários rudes.
+
+## Ferramentas
+
+## Documentação de código
+
+## Formatação de strings
+
+## Ambiente virtual
+
+## Anti-padrões
+
+## Referências
+
+  - https://realpython.com/tutorials/best-practices/
+  - https://www.python.org/dev/peps/pep-0008/
+  - https://docs.python-guide.org/
