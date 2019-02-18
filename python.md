@@ -44,9 +44,15 @@ No artigo [Python Code Quality: Tools & Best Practices](https://realpython.com/p
 Para documentar código escrito em Python temos diversas técnicas, comentários, documentação de pacotes, módulos, classes, métodos e funções bem como documentação do projeto.
 Cada qual tem suas peculiaridades e importância.
 
-O artigo []("https://realpython.com/documenting-python-code/") contém uma coletânia boa de ferramentas e explicações sobre as melhores maneiras de documentação existentes no ecosistema da linguagem Python. 
+O artigo [Documenting Python Code: A Complete Guide]("https://realpython.com/documenting-python-code/") contém uma coletânia boa de ferramentas e explicações sobre as melhores maneiras de documentação existentes no ecosistema da linguagem Python. 
 
 ## Formatação de strings
+
+Ao longo dos anos a interpolação/substituição de valores em strings na linguagem Python sofreu mudanças.
+Os programadores Python foram percebendo necessidades e outras opções, comparando a outras linguagens e então os desenvolvedores da linguagem Python elaboraram alternativas.
+Hoje em dia existem basicamente quatro formas para formatar strings em Python, interpolação com o operador '%' é a mais antiga, utilizando Template Srings, utilizando o método str.format e o mais moderno f-strings.
+
+No artigo [Python String Formatting Best Practices]("https://realpython.com/python-string-formatting/") são explicadas as quatro formas e é apresentado um info gráfico útil para decidir qual maneira utilizar.
 
 ## Ambiente virtual
 
