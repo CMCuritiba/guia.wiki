@@ -41,6 +41,11 @@ No artigo [Python Code Quality: Tools & Best Practices](https://realpython.com/p
 
 ## Documentação de código
 
+Para documentar código escrito em Python temos diversas técnicas, comentários, documentação de pacotes, módulos, classes, métodos e funções bem como documentação do projeto.
+Cada qual tem suas peculiaridades e importância.
+
+O artigo []("https://realpython.com/documenting-python-code/") contém uma coletânia boa de ferramentas e explicações sobre as melhores maneiras de documentação existentes no ecosistema da linguagem Python. 
+
 ## Formatação de strings
 
 ## Ambiente virtual
