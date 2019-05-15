@@ -18,7 +18,7 @@ curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
 python get-pip.py
 ```
 
-## 1.3. Vitualenv
+## 1.3. Virtualenv
 Para criar e gerenciar ambientes virtuais de maneira mais fácil.
 ```
 pip install virtualenv
